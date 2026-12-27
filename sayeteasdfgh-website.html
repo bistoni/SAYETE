@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="خرید انواع ضایعات با قیمت‌گذاری شفاف و فرایند منظم">
+  <title>سایته | خرید حرفه‌ای ضایعات</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+    :root{--ink:#11120f;--gold:#c7a568;--gold2:#e8d2a4;--paper:#f6f3ed;--muted:#a9a59b;--line:rgba(255,255,255,.13)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:#f7f4ed;font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,#80623a,var(--gold2),#8d6a39)}
+    header{position:sticky;top:0;z-index:20;background:rgba(17,18,15,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.3px}
+    .brandmark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);transform:rotate(45deg);font-size:20px}
+    .brandmark span{transform:rotate(-45deg)}
+    .brand small{display:block;color:var(--muted);font-size:10px;font-weight:400;letter-spacing:1.4px}
+    .links{display:flex;gap:27px;color:#d4d0c7;font-size:13px}
+    .links a:hover{color:var(--gold2)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 21px;border:1px solid var(--gold);color:var(--gold2);font:inherit;font-size:13px;transition:.25s;cursor:pointer;background:transparent}
+    .nav-cta:hover,.btn:hover{background:var(--gold);color:#171611}
+    .hero{position:relative;overflow:hidden;padding:105px 0 90px;background:radial-gradient(ellipse at 75% 35%,rgba(164,126,65,.18),transparent 40%),linear-gradient(120deg,#171813,#10110f 65%)}
+    .hero:after{content:"";position:absolute;inset:22px;border:1px solid rgba(199,165,104,.12);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:1}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:12px;letter-spacing:1.5px}
+    .eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
+    h1{font-size:clamp(38px,5.4vw,70px);line-height:1.35;margin:22px 0 18px;font-weight:800;letter-spacing:-1.5px}
+    h1 em{font-style:normal;color:var(--gold2)}
+    .hero p{max-width:590px;color:#c2beb4;font-size:15px;line-height:2.2}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn.primary{background:linear-gradient(120deg,#e4c990,#b48b4e);color:#171611;border:0;font-weight:700}
+    .hero-note{margin-top:34px;color:#8f8b81;font-size:11px}
+    .visual{min-height:390px;position:relative;display:grid;place-items:center}
+    .seal{width:min(330px,75vw);aspect-ratio:1;border:1px solid rgba(211,179,121,.7);border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 0 15px rgba(199,165,104,.035),0 0 0 45px rgba(199,165,104,.025),inset 0 0 70px rgba(199,165,104,.08)}
+    .seal:before,.seal:after{content:"";position:absolute;border:1px solid rgba(199,165,104,.28);border-radius:50%;inset:18px}
+    .seal:after{inset:35px;border-style:dashed}
+    .seal-inner{text-align:center;color:var(--gold2);z-index:1}
+    .seal-inner .monogram{font-size:86px;line-height:1;font-weight:300}
+    .seal-inner strong{display:block;font-size:13px;letter-spacing:3px;margin-top:16px}
+    .seal-inner small{font-size:10px;color:#a89a7e;letter-spacing:2px}
+    .orbit{position:absolute;width:9px;height:9px;background:var(--gold2);border-radius:50%;top:12%;right:18%;box-shadow:0 0 20px var(--gold)}
+    .side-label{position:absolute;bottom:15px;left:0;color:#8c8577;font-size:10px;letter-spacing:2px;writing-mode:vertical-rl}
+    .trustbar{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#151611}
+    .trustgrid{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0}
+    .trustitem{text-align:center;border-left:1px solid var(--line);padding:4px 15px}
+    .trustitem:last-child{border:0}
+    .trustitem b{display:block;color:var(--gold2);font-size:15px}
+    .trustitem span{font-size:11px;color:#99958a}
+    section{padding:90px 0}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 46px}
+    .kicker{color:var(--gold);font-size:11px;letter-spacing:2px}
+    h2{font-size:clamp(27px,3.5vw,42px);margin:10px 0 12px}
+    .section-head p{color:#aaa69b;font-size:13px}
+    .services{background:var(--paper);color:#1b1b17}
+    .services .section-head p{color:#77736b}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .service{background:#fff;border:1px solid #e8e1d5;padding:28px 25px;min-height:220px;position:relative;transition:.25s}
+    .service:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(31,25,15,.08);border-color:#c5a36b}
+    .service .num{color:#b18a50;font-size:12px;letter-spacing:2px}
+    .service h3{margin:15px 0 8px;font-size:19px}
+    .service p{color:#77736b;font-size:12px;line-height:2}
+    .service .corner{position:absolute;left:22px;top:20px;color:#d7c7a8;font-size:27px}
+    .process{background:#141510}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .step{padding:25px 20px;border-top:1px solid var(--gold);background:linear-gradient(180deg,rgba(199,165,104,.08),transparent)}
+    .step b{font-size:28px;color:var(--gold);font-weight:300}
+    .step h3{font-size:15px;margin:8px 0}
+    .step p{font-size:12px;color:#aaa69b}
+    .request{background:linear-gradient(120deg,#201e17,#11120f)}
+    .request-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+    .request-copy h2{font-size:38px}
+    .request-copy p{color:#aaa69b;font-size:13px}
+    .contactline{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);color:var(--gold2);font-size:12px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#1a1b15;border:1px solid rgba(199,165,104,.3);padding:28px}
+    label{display:block;font-size:11px;color:#c7b995;margin-bottom:6px}
+    input,select,textarea{width:100%;padding:12px 13px;background:#11120f;border:1px solid #39372e;color:#f5f0e5;font:inherit;font-size:12px;outline:none;border-radius:0}
+    input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+    textarea{min-height:95px;resize:vertical}
+    .full{grid-column:1/-1}
+    .form-note{font-size:10px;color:#928d80;grid-column:1/-1;margin:0}
+    .form-status{grid-column:1/-1;color:var(--gold2);font-size:12px;min-height:24px}
+    footer{border-top:1px solid var(--line);padding:27px 0;color:#898579;font-size:11px}
+    .footerrow{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .gold{color:var(--gold2)}
+    @media(max-width:850px){.hero-grid,.request-grid{grid-template-columns:1fr;gap:35px}.visual{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:70px}.nav-cta{padding:9px 12px;font-size:11px}.hero{padding:75px 0 55px}.hero:after{inset:10px}.hero-grid{gap:15px}.visual{min-height:260px}.seal{width:230px}.seal-inner .monogram{font-size:65px}.trustgrid{grid-template-columns:1fr;gap:14px}.trustitem{border-left:0;border-bottom:1px solid var(--line);padding-bottom:14px}.trustitem:last-child{border:0}.cards,.steps{grid-template-columns:1fr}section{padding:65px 0}form{grid-template-columns:1fr;padding:18px}.full{grid-column:auto}.request-copy h2{font-size:30px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="صفحه اصلی">
+        <div class="brandmark"><span>س</span></div>
+        <div>سایته <small>SAYETEASDFGH • RECYCLE & TRADE</small></div>
+      </a>
+      <nav class="links">
+        <a href="#home">صفحه اصلی</a><a href="#services">خدمات ما</a><a href="#process">روند همکاری</a><a href="#request">ثبت درخواست</a>
+      </nav>
+      <a class="nav-cta" href="#request">ارزیابی و فروش ضایعات <span>←</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">تجارت مسئولانه • ارزش‌آفرینی دوباره</div>
+          <h1>ضایعات شما،<br><em>ارزش دوباره</em> پیدا می‌کند.</h1>
+          <p>در سایته، خرید ضایعات با رویکردی حرفه‌ای، قیمت‌گذاری شفاف و هماهنگی منظم انجام می‌شود. برای دریافت مشاوره و ثبت درخواست فروش، اطلاعات اولیه خود را ارسال کنید.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#request">درخواست ارزیابی <span>←</span></a>
+            <a class="btn" href="#services">آشنایی با خدمات</a>
+          </div>
+          <div class="hero-note">پاسخ‌گویی محترمانه • بررسی دقیق • هماهنگی پیش از معامله</div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="seal"><div class="seal-inner"><div class="monogram">س</div><strong>SAYETE</strong><small>TRUST • VALUE • PROCESS</small></div></div>
+          <i class="orbit"></i><div class="side-label">PROFESSIONAL SCRAP PURCHASING</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trustbar">
+      <div class="wrap trustgrid">
+        <div class="trustitem"><b>قیمت‌گذاری شفاف</b><span>بررسی نوع، کیفیت و مقدار بار</span></div>
+        <div class="trustitem"><b>روند هماهنگ و منظم</b><span>از ثبت درخواست تا توافق نهایی</span></div>
+        <div class="trustitem"><b>ارتباط حرفه‌ای</b><span>پاسخ‌گویی روشن و محترمانه</span></div>
+      </div>
+    </div>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">OUR SERVICES</div>
+          <h2>زمینه‌های فعالیت ما</h2>
+          <p>نوع ضایعات و شرایط بار را اعلام کنید تا امکان بررسی و اعلام شرایط خرید مشخص شود.</p>
+        </div>
+        <div class="cards">
+          <article class="service"><div class="num">01 / METAL</div><div class="corner">◇</div><h3>ضایعات فلزی</h3><p>بررسی و خرید انواع ضایعات آهنی و فلزات، متناسب با نوع و مشخصات بار.</p></article>
+          <article class="service"><div class="num">02 / COPPER</div><div class="corner">◇</div><h3>مس و آلومینیوم</h3><p>دریافت اطلاعات مربوط به ضایعات مس، آلومینیوم و سایر فلزات غیرآهنی.</p></article>
+          <article class="service"><div class="num">03 / INDUSTRIAL</div><div class="corner">◇</div><h3>ضایعات صنعتی</h3><p>بررسی ضایعات کارگاهی، کارخانه‌ای و اقلام مازاد قابل بازیافت.</p></article>
+          <article class="service"><div class="num">04 / EQUIPMENT</div><div class="corner">◇</div><h3>ماشین‌آلات و تجهیزات</h3><p>ثبت درخواست بررسی تجهیزات مستعمل و قطعات مازاد صنعتی.</p></article>
+          <article class="service"><div class="num">05 / PLASTIC</div><div class="corner">◇</div><h3>ضایعات پلاستیکی</h3><p>بررسی انواع ضایعات پلاستیک بر اساس جنس، تفکیک و مقدار.</p></article>
+          <article class="service"><div class="num">06 / CUSTOM</div><div class="corner">◇</div><h3>سایر اقلام قابل بازیافت</h3><p>اگر نوع ضایعات شما در فهرست نیست، جزئیات آن را برای بررسی ارسال کنید.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">HOW WE WORK</div>
+          <h2>روند همکاری، روشن و مرحله‌به‌مرحله</h2>
+          <p>از اولین تماس تا توافق نهایی، هر مرحله با هماهنگی و اطلاع‌رسانی انجام می‌شود.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><b>۰۱</b><h3>ثبت درخواست</h3><p>نوع ضایعات، مقدار تقریبی و شهر خود را ثبت کنید.</p></div>
+          <div class="step"><b>۰۲</b><h3>بررسی اطلاعات</h3><p>مشخصات اعلام‌شده برای امکان‌سنجی و ارزیابی اولیه بررسی می‌شود.</p></div>
+          <div class="step"><b>۰۳</b><h3>هماهنگی و اعلام شرایط</h3><p>جزئیات بازدید، وزن‌کشی و شرایط پیشنهادی با شما هماهنگ می‌شود.</p></div>
+          <div class="step"><b>۰۴</b><h3>توافق و انجام معامله</h3><p>در صورت توافق طرفین، مراحل نهایی طبق شرایط مورد تأیید انجام می‌شود.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="request" id="request">
+      <div class="wrap request-grid">
+        <div class="request-copy">
+          <div class="kicker">START A REQUEST</div>
+          <h2>برای فروش ضایعات خود،<br><span class="gold">با ما در ارتباط باشید.</span></h2>
+          <p>فرم روبه‌رو را تکمیل کنید تا اطلاعات موردنیاز برای بررسی اولیه آماده باشد. لطفاً اطلاعات تماس صحیح وارد کنید.</p>
+          <div class="contactline">اطلاعات تماس مجموعه<br><span style="color:#8e897e">شماره تماس و نشانی رسمی پس از دریافت اطلاعات شما در این قسمت درج می‌شود.</span></div>
+        </div>
+        <form id="requestForm">
+          <div><label for="fullname">نام و نام خانوادگی</label><input id="fullname" name="fullname" required placeholder="نام شما"></div>
+          <div><label for="phone">شماره تماس</label><input id="phone" name="phone" required inputmode="tel" placeholder="شماره تماس"></div>
+          <div><label for="kind">نوع ضایعات</label><select id="kind" name="kind" required><option value="">انتخاب کنید</option><option>آهن و فلزات</option><option>مس و آلومینیوم</option><option>ضایعات صنعتی</option><option>ماشین‌آلات و تجهیزات</option><option>پلاستیک</option><option>سایر موارد</option></select></div>
+          <div><label for="amount">مقدار تقریبی</label><input id="amount" name="amount" placeholder="مثلاً ۲ تن"></div>
+          <div class="full"><label for="city">شهر / محدوده</label><input id="city" name="city" placeholder="محل قرارگیری بار"></div>
+          <div class="full"><label for="details">توضیحات تکمیلی</label><textarea id="details" name="details" placeholder="توضیحات مربوط به نوع، وضعیت و شرایط بار..."></textarea></div>
+          <button class="btn primary full" type="submit">آماده‌سازی درخواست <span>←</span></button>
+          <p class="form-note">این نسخه نمایشی است؛ فرم هنوز به سامانه ارسال یا شماره تماس متصل نشده است.</p>
+          <div class="form-status" id="formStatus" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footerrow">
+      <div>© <span id="year"></span> سایته — تمامی حقوق محفوظ است.</div>
+      <div>خرید ضایعات با <span class="gold">شفافیت، احترام و نظم</span></div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('requestForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(this);
+      const summary = [
+        'درخواست فروش ضایعات',
+        'نام: ' + data.get('fullname'),
+        'تلفن: ' + data.get('phone'),
+        'نوع ضایعات: ' + data.get('kind'),
+        'مقدار: ' + (data.get('amount') || 'ذکر نشده'),
+        'شهر: ' + (data.get('city') || 'ذکر نشده'),
+        'توضیحات: ' + (data.get('details') || 'ندارد')
+      ].join('\n');
+      const status = document.getElementById('formStatus');
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(summary).then(() => {
+          status.textContent = 'متن درخواست کپی شد. برای ارسال واقعی، باید فرم به شماره تماس یا سامانه مجموعه متصل شود.';
+        }).catch(() => { status.textContent = 'فرم تکمیل شد؛ برای ارسال واقعی باید راه ارتباطی مجموعه به سایت متصل شود.'; });
+      } else {
+        status.textContent = 'فرم تکمیل شد؛ برای ارسال واقعی باید راه ارتباطی مجموعه به سایت متصل شود.';
+      }
+    });
+  </script>
+</body>
+</html>
